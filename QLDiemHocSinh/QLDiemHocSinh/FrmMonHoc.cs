@@ -11,6 +11,7 @@ namespace QLDiemHocSinh
         public FrmMonHoc()
         {
             InitializeComponent();
+            GiaoDien.BieuTuong(this);
             GiaoDien.Luoi(dgvMon, false);
         }
 

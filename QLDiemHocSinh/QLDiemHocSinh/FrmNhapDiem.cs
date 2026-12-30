@@ -20,6 +20,7 @@ namespace QLDiemHocSinh
         public FrmNhapDiem()
         {
             InitializeComponent();
+            GiaoDien.BieuTuong(this);
             GiaoDien.Luoi(dgvDiem, true);
             GiaoDien.ThemCot(dgvDiem, "MaHS", "Mã HS", 80, true, false);
             GiaoDien.ThemCot(dgvDiem, "HoTen", "Họ và tên", 200, true, false);

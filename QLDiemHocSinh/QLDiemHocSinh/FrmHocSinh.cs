@@ -14,6 +14,7 @@ namespace QLDiemHocSinh
         public FrmHocSinh()
         {
             InitializeComponent();
+            GiaoDien.BieuTuong(this);
             GiaoDien.Luoi(dgvHocSinh, false);
         }
 

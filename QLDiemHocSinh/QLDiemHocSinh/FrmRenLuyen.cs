@@ -15,6 +15,7 @@ namespace QLDiemHocSinh
         public FrmRenLuyen()
         {
             InitializeComponent();
+            GiaoDien.BieuTuong(this);
             GiaoDien.Luoi(dgvRL, true);
             GiaoDien.ThemCot(dgvRL, "MaHS", "Mã HS", 80, true, false);
             GiaoDien.ThemCot(dgvRL, "HoTen", "Họ và tên", 190, true, false);

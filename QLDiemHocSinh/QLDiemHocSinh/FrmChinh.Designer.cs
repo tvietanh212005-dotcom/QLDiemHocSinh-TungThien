@@ -374,7 +374,7 @@
             this.dgvLop.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right) | System.Windows.Forms.AnchorStyles.Bottom)));
             this.dgvLop.Location = new System.Drawing.Point(20, 232);
             this.dgvLop.Name = "dgvLop";
-            this.dgvLop.Size = new System.Drawing.Size(664, 246);
+            this.dgvLop.Size = new System.Drawing.Size(664, 234);
             this.dgvLop.TabIndex = 33;
             // 
             // lblBieuDo
@@ -402,7 +402,7 @@
             this.lblNhanh.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.lblNhanh.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.lblNhanh.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
-            this.lblNhanh.Location = new System.Drawing.Point(20, 492);
+            this.lblNhanh.Location = new System.Drawing.Point(20, 478);
             this.lblNhanh.Name = "lblNhanh";
             this.lblNhanh.Size = new System.Drawing.Size(300, 24);
             this.lblNhanh.TabIndex = 36;
@@ -416,7 +416,7 @@
             this.btnHS.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnHS.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
             this.btnHS.UseVisualStyleBackColor = false;
-            this.btnHS.Location = new System.Drawing.Point(20, 522);
+            this.btnHS.Location = new System.Drawing.Point(20, 508);
             this.btnHS.Name = "btnHS";
             this.btnHS.Size = new System.Drawing.Size(204, 52);
             this.btnHS.TabIndex = 37;
@@ -431,7 +431,7 @@
             this.btnDiem.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnDiem.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
             this.btnDiem.UseVisualStyleBackColor = false;
-            this.btnDiem.Location = new System.Drawing.Point(234, 522);
+            this.btnDiem.Location = new System.Drawing.Point(234, 508);
             this.btnDiem.Name = "btnDiem";
             this.btnDiem.Size = new System.Drawing.Size(204, 52);
             this.btnDiem.TabIndex = 38;
@@ -446,7 +446,7 @@
             this.btnRL.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnRL.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
             this.btnRL.UseVisualStyleBackColor = false;
-            this.btnRL.Location = new System.Drawing.Point(448, 522);
+            this.btnRL.Location = new System.Drawing.Point(448, 508);
             this.btnRL.Name = "btnRL";
             this.btnRL.Size = new System.Drawing.Size(204, 52);
             this.btnRL.TabIndex = 39;
@@ -461,7 +461,7 @@
             this.btnTK.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnTK.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
             this.btnTK.UseVisualStyleBackColor = false;
-            this.btnTK.Location = new System.Drawing.Point(662, 522);
+            this.btnTK.Location = new System.Drawing.Point(662, 508);
             this.btnTK.Name = "btnTK";
             this.btnTK.Size = new System.Drawing.Size(204, 52);
             this.btnTK.TabIndex = 40;
@@ -476,7 +476,7 @@
             this.btnXet.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnXet.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
             this.btnXet.UseVisualStyleBackColor = false;
-            this.btnXet.Location = new System.Drawing.Point(876, 522);
+            this.btnXet.Location = new System.Drawing.Point(876, 508);
             this.btnXet.Name = "btnXet";
             this.btnXet.Size = new System.Drawing.Size(204, 52);
             this.btnXet.TabIndex = 41;
@@ -487,7 +487,7 @@
             // 
             this.lblTrangThai.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.lblTrangThai.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblTrangThai.Location = new System.Drawing.Point(20, 602);
+            this.lblTrangThai.Location = new System.Drawing.Point(20, 582);
             this.lblTrangThai.Name = "lblTrangThai";
             this.lblTrangThai.Size = new System.Drawing.Size(700, 24);
             this.lblTrangThai.TabIndex = 42;
@@ -498,7 +498,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1100, 640);
+            this.ClientSize = new System.Drawing.Size(1100, 620);
             this.Controls.Add(this.lblTrangThai);
             this.Controls.Add(this.btnXet);
             this.Controls.Add(this.btnTK);
@@ -519,7 +519,7 @@
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular);
             this.ForeColor = System.Drawing.Color.FromArgb(38, 50, 46);
             this.MainMenuStrip = this.menuChinh;
-            this.MinimumSize = new System.Drawing.Size(1116, 679);
+            this.MinimumSize = new System.Drawing.Size(1116, 659);
             this.Name = "FrmChinh";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Quản lý điểm học sinh - Trường THPT Tùng Thiện";

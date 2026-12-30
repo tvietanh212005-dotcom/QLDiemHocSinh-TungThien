@@ -12,6 +12,7 @@ namespace QLDiemHocSinh
         public FrmTongKet()
         {
             InitializeComponent();
+            GiaoDien.BieuTuong(this);
             GiaoDien.Luoi(dgvTongKet, false);
         }
 

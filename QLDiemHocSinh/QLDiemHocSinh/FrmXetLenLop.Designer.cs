@@ -159,7 +159,7 @@
             this.dgvXet.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right) | System.Windows.Forms.AnchorStyles.Bottom)));
             this.dgvXet.Location = new System.Drawing.Point(20, 110);
             this.dgvXet.Name = "dgvXet";
-            this.dgvXet.Size = new System.Drawing.Size(836, 500);
+            this.dgvXet.Size = new System.Drawing.Size(836, 462);
             this.dgvXet.TabIndex = 10;
             this.dgvXet.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvXet_CellClick);
             this.dgvXet.CellFormatting += new System.Windows.Forms.DataGridViewCellFormattingEventHandler(this.dgvXet_CellFormatting);
@@ -169,7 +169,7 @@
             this.dgvMon.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right) | System.Windows.Forms.AnchorStyles.Bottom)));
             this.dgvMon.Location = new System.Drawing.Point(872, 110);
             this.dgvMon.Name = "dgvMon";
-            this.dgvMon.Size = new System.Drawing.Size(348, 302);
+            this.dgvMon.Size = new System.Drawing.Size(348, 290);
             this.dgvMon.TabIndex = 11;
             // 
             // lblCanCu
@@ -177,9 +177,9 @@
             this.lblCanCu.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.lblCanCu.BackColor = System.Drawing.Color.FromArgb(232, 241, 237);
             this.lblCanCu.Padding = new System.Windows.Forms.Padding(8);
-            this.lblCanCu.Location = new System.Drawing.Point(872, 422);
+            this.lblCanCu.Location = new System.Drawing.Point(872, 410);
             this.lblCanCu.Name = "lblCanCu";
-            this.lblCanCu.Size = new System.Drawing.Size(348, 188);
+            this.lblCanCu.Size = new System.Drawing.Size(348, 162);
             this.lblCanCu.TabIndex = 12;
             this.lblCanCu.Text = "";
             // 
@@ -187,7 +187,7 @@
             // 
             this.lblThongKe.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.lblThongKe.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblThongKe.Location = new System.Drawing.Point(20, 622);
+            this.lblThongKe.Location = new System.Drawing.Point(20, 584);
             this.lblThongKe.Name = "lblThongKe";
             this.lblThongKe.Size = new System.Drawing.Size(1200, 24);
             this.lblThongKe.TabIndex = 13;
@@ -198,7 +198,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1240, 660);
+            this.ClientSize = new System.Drawing.Size(1240, 620);
             this.Controls.Add(this.lblThongKe);
             this.Controls.Add(this.lblCanCu);
             this.Controls.Add(this.dgvMon);
@@ -214,7 +214,7 @@
             this.Controls.Add(this.pnlDau);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular);
             this.ForeColor = System.Drawing.Color.FromArgb(38, 50, 46);
-            this.MinimumSize = new System.Drawing.Size(1256, 699);
+            this.MinimumSize = new System.Drawing.Size(1256, 659);
             this.Name = "FrmXetLenLop";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Xét lên lớp";

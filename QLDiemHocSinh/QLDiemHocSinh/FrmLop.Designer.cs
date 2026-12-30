@@ -279,7 +279,7 @@
             this.dgvLop.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right) | System.Windows.Forms.AnchorStyles.Bottom)));
             this.dgvLop.Location = new System.Drawing.Point(20, 344);
             this.dgvLop.Name = "dgvLop";
-            this.dgvLop.Size = new System.Drawing.Size(960, 276);
+            this.dgvLop.Size = new System.Drawing.Size(960, 256);
             this.dgvLop.TabIndex = 22;
             this.dgvLop.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvLop_CellClick);
             // 
@@ -288,7 +288,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1000, 640);
+            this.ClientSize = new System.Drawing.Size(1000, 620);
             this.Controls.Add(this.dgvLop);
             this.Controls.Add(this.btnTim);
             this.Controls.Add(this.txtTim);
@@ -313,7 +313,7 @@
             this.Controls.Add(this.pnlDau);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular);
             this.ForeColor = System.Drawing.Color.FromArgb(38, 50, 46);
-            this.MinimumSize = new System.Drawing.Size(1016, 679);
+            this.MinimumSize = new System.Drawing.Size(1016, 659);
             this.Name = "FrmLop";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Lớp học";

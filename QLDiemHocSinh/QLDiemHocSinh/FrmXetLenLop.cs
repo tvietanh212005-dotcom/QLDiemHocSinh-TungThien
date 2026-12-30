@@ -13,6 +13,7 @@ namespace QLDiemHocSinh
         public FrmXetLenLop()
         {
             InitializeComponent();
+            GiaoDien.BieuTuong(this);
             GiaoDien.Luoi(dgvXet, false);
             GiaoDien.Luoi(dgvMon, false);
         }

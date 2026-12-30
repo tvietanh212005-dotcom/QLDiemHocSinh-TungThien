@@ -10,6 +10,7 @@ namespace QLDiemHocSinh
         public FrmTrongSo()
         {
             InitializeComponent();
+            GiaoDien.BieuTuong(this);
             GiaoDien.Luoi(dgvHeSo, true);
             GiaoDien.ThemCot(dgvHeSo, "MaLoai", "Mã", 70, true, true);
             GiaoDien.ThemCot(dgvHeSo, "TenLoai", "Loại điểm", 300, true, false);

@@ -402,7 +402,7 @@
             this.dgvHocSinh.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right) | System.Windows.Forms.AnchorStyles.Bottom)));
             this.dgvHocSinh.Location = new System.Drawing.Point(20, 304);
             this.dgvHocSinh.Name = "dgvHocSinh";
-            this.dgvHocSinh.Size = new System.Drawing.Size(1060, 356);
+            this.dgvHocSinh.Size = new System.Drawing.Size(1060, 296);
             this.dgvHocSinh.TabIndex = 33;
             this.dgvHocSinh.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvHocSinh_CellClick);
             // 
@@ -411,7 +411,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1100, 680);
+            this.ClientSize = new System.Drawing.Size(1100, 620);
             this.Controls.Add(this.dgvHocSinh);
             this.Controls.Add(this.lblKetQua);
             this.Controls.Add(this.btnTim);
@@ -447,7 +447,7 @@
             this.Controls.Add(this.pnlDau);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular);
             this.ForeColor = System.Drawing.Color.FromArgb(38, 50, 46);
-            this.MinimumSize = new System.Drawing.Size(1116, 719);
+            this.MinimumSize = new System.Drawing.Size(1116, 659);
             this.Name = "FrmHocSinh";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Hồ sơ học sinh";

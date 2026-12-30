@@ -18,6 +18,12 @@ namespace QLDiemHocSinh
         public static readonly Color Cam = Color.FromArgb(178, 98, 12);
         public static readonly Color Xanh = Color.FromArgb(28, 96, 152);
 
+        /// <summary>Dùng biểu tượng của chương trình cho cửa sổ thay cho biểu tượng mặc định.</summary>
+        public static void BieuTuong(Form f)
+        {
+            f.Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+        }
+
         public static void Luoi(DataGridView g, bool choSua)
         {
             g.AllowUserToAddRows = false;
